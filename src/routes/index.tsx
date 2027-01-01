@@ -589,7 +589,7 @@ function Footer() {
             marginLeft: 20,
           }}
         >
-          Built by @mojeebeth
+          Built by @mojeebdev
         </span>
       </div>
 
@@ -597,7 +597,7 @@ function Footer() {
         <a href="https://github.com/mojeebdev/relaypost" target="_blank" rel="noopener noreferrer" style={linkStyle}>
           GitHub
         </a>
-        <a href="https://x.com/mojeebeth" target="_blank" rel="noopener noreferrer" style={linkStyle}>
+        <a href="https://x.com/mojeebdev" target="_blank" rel="noopener noreferrer" style={linkStyle}>
           X / Twitter
         </a>
         <a href="https://blindspotlab.xyz" target="_blank" rel="noopener noreferrer" style={linkStyle}>

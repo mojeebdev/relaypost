@@ -29,7 +29,7 @@ async function copyToClipboard(text: string, successMsg: string) {
 }
 
 function LinkifyHandle({ text }: { text: string }) {
-  const parts = text.split("@mojeebeth");
+  const parts = text.split("@mojeebdev");
   if (parts.length === 1) return <>{text}</>;
   return (
     <>
@@ -38,13 +38,13 @@ function LinkifyHandle({ text }: { text: string }) {
           {part}
           {i < parts.length - 1 && (
             <a
-              href="https://x.com/mojeebeth"
+              href="https://x.com/mojeebdev"
               target="_blank"
               rel="noopener noreferrer"
               style={{ color: "var(--accent)", textDecoration: "underline", textUnderlineOffset: 2 }}
               onClick={(e) => e.stopPropagation()}
             >
-              @mojeebeth
+              @mojeebdev
             </a>
           )}
         </span>
