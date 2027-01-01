@@ -2,7 +2,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 
-const SIGNATURE = "— First published on X. Follow @mojeebeth for daily builds and breakdowns.";
+const SIGNATURE = "— First published on X. Follow @mojeebdev for daily builds and breakdowns.";
 
 const SYSTEM = `You are RELAY, a content reformatter. First, identify the CORE IDEA in the X post. Then reformat it natively for the target platform while preserving the author's voice, ideas, and specifics. Never invent facts. Never add hashtags unless they were already there. Output ONLY the reformatted post text — no preamble, no quotes, no commentary, no markdown code fences.`;
 

@@ -16,7 +16,7 @@ RELAY is an X-first content distribution tool built during World Product Day Hac
 | **Medium** | Full Markdown article | H1 title, H2 sections, ~350–550 words |
 | **Facebook** | Plain text post | Conversational, 3 inline emojis, under 300 words |
 
-Every version ends with: `— First published on X. Follow @mojeebeth for daily builds and breakdowns.`
+Every version ends with: `— First published on X. Follow @mojeebdev for daily builds and breakdowns.`
 
 ---
 
@@ -183,4 +183,4 @@ Tracked via Novus.ai:
 
 ## Author
 
-Built by **mojeebeth** during World Product Day Hackathon 2026.
+Built by **mojeebdev** during World Product Day Hackathon 2026.
