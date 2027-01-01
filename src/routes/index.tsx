@@ -593,7 +593,7 @@ function Footer() {
         </span>
       </div>
 
-      <div style={{ display: "flex", gap: 20, flexWrap: "wrap" }}>
+      <div style={{ display: "flex", gap: 20, flexWrap: "wrap", alignItems: "center" }}>
         <a href="https://github.com/mojeebdev/relaypost" target="_blank" rel="noopener noreferrer" style={linkStyle}>
           GitHub
         </a>
@@ -602,6 +602,23 @@ function Footer() {
         </a>
         <a href="https://blindspotlab.xyz" target="_blank" rel="noopener noreferrer" style={linkStyle}>
           BlindspotLab
+        </a>
+        {/* RELAY's Arcapush listing. The badge is an SVG drawn by arcapush.com (dark version); the image loads with
+            no referrer, and the link keeps its referrer so Arcapush can count the visits RELAY sends. */}
+        <a
+          href="https://arcapush.com/hackathon/relay-write-once-distribute-everywhere"
+          target="_blank"
+          rel="noopener"
+          style={{ display: "block", lineHeight: 0 }}
+        >
+          <img
+            src="https://arcapush.com/badge/hackathon/relay-write-once-distribute-everywhere?theme=dark"
+            alt="RELAY on Arcapush"
+            height={28}
+            loading="lazy"
+            referrerPolicy="no-referrer"
+            style={{ display: "block", height: 28, width: "auto" }}
+          />
         </a>
       </div>
 
